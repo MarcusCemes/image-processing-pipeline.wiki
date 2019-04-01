@@ -1,5 +1,3 @@
-# Troubleshooting
-
 When something fails, RIB tries its best to throw in a well-defined error code. Depending on where it happened, it will either be in the `errors.json` file (worker thread) or in the terminal and in the `IResult` response (main thread).
 
 ## General error codes
@@ -16,7 +14,7 @@ These are thrown by the preparation class before the workers get fired up.
 
 ### E100 General preparation error
 
-A common error, a task failed while the program was preparing. This could be a problem with SHARP, no images being found, disk permissions, etc. More details about the error should be written to the terminal.
+A common error, a task failed while the program was preparing. This could be a problem with SHARP, no images were found, disk permissions, etc. More details about the error should be written to the terminal.
 
 ### E101 Fatal preparation error
 
