@@ -1,3 +1,15 @@
+## Debugging
+
+If you're not sure what's going on with the workers, RIB exposes several [debug](https://www.npmjs.com/package/debug) namespaces that you can tap into by setting the `DEBUG` environmental variable in your terminal. Each worker will be assigned to its own namespace in the form of `RIBWorker:x` where `x` is a number.
+
+```
+SET DEBUG="RIBWorker*"      // Command Prompt (Win)
+$env:DEBUG = "RIBWorker*"  // PowerShell (Win)
+export DEBUG="RIBWorker*"   // Bash (macOS + Linux)
+```
+
+It might be a good idea to make the main application less verbose, as not to overwrite the output.
+
 When something fails, RIB tries its best to throw in a well-defined error code. Depending on where it happened, it will either be in the `errors.json` file (worker thread) or in the terminal and in the `IResult` response (main thread).
 
 ## General error codes
